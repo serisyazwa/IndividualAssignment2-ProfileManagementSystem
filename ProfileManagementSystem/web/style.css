@@ -1,0 +1,110 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Jun 20,S 2026, 11:23:25 PM
+    Author     : seris
+*/
+    body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffe6f0, #e6f7ff);
+    margin: 0;
+    padding: 0;
+    }
+
+    .container {
+    width: 60%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px gray;
+    }
+
+    h1 {
+    text-align: center;
+    color: #ff5fa2;
+    }
+
+    label {
+    font-weight: bold;
+    color: #444;
+    }
+
+    input[type=text],
+    input[type=email],
+    textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    }
+
+    input[type=submit] {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff5fa2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    }
+
+    input[type=submit]:hover {
+    background-color: #e84d91;
+    }
+
+    .btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #ff5fa2;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 10px;
+    }
+
+    .btn:hover {
+    background-color: #e84d91;
+    }
+
+    .icon {
+    text-align: center;
+    font-size: 50px;
+    color: #ff5fa2;
+    margin-bottom: 15px;
+    }
+
+    p {
+    font-size: 18px;
+    background-color: #fff0f6;
+    padding: 10px;
+    border-radius: 10px;
+    }
+
+    table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    }
+
+    th {
+    background-color: #ff5fa2;
+    color: white;
+    padding: 10px;
+    }
+
+    td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    }
+
+    tr:nth-child(even) {
+    background-color: #f9f9f9;
+    }
+
